@@ -124,18 +124,18 @@ accesibilidad contra el brief:
 
 ## Convenciones de commit
 
-Usa **Conventional Commits con Gitmoji**: `<tipo>(<scope opcional>) <gitmoji>: <descripción>`.
+Usa **Conventional Commits**: `<tipo>(<scope opcional>): <descripción>`.
 
 ```
-feat(cover) ✨: portada con isotipo a la izquierda
-fix(section) 🐛: corrige el contraste del watermark
-style(brand) 🎨: ajusta el token de acento púrpura
-docs(brand) 📚: documenta la paleta en BRAND.md
-refactor(StatCard) ♻️: usa resolveAccent en vez de hex
+feat(cover): portada con isotipo a la izquierda
+fix(section): corrige el contraste del watermark
+style(brand): ajusta el token de acento púrpura
+docs(brand): documenta la paleta en BRAND.md
+refactor(StatCard): usa resolveAccent en vez de hex
 ```
 
-Tipos comunes: `feat` ✨, `fix` 🐛, `docs` 📚, `style` 🎨, `refactor` ♻️, `perf` ⚡, `chore` 🔧,
-`build` 📦, `ci`. Sujeto en imperativo y ≤ 72 caracteres.
+Tipos comunes: `feat`, `fix`, `docs`, `style`, `refactor`, `perf`, `chore`,
+`build`, `ci`. Sujeto en imperativo y ≤ 72 caracteres.
 
 ## Spec-driven development (SDD) para decks
 

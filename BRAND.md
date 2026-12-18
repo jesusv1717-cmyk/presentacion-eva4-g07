@@ -85,7 +85,7 @@ La **misma** paleta se define en **tres** archivos que **deben permanecer sincro
 
 ## Accesibilidad y contraste
 
-- **Cuerpo `ink` (`#1E293B`) sobre blanco/crema:** contraste excepcional (>12:1) — apto para texto. ✅
+- **Cuerpo `ink` (`#1E293B`) sobre blanco/crema:** contraste excepcional (>12:1) — apto para texto.
 - **Rojo corporativo `primary` (`#E11927`) sobre blanco:** ratio de contraste ~4.6:1 (cumple WCAG AA para texto grande y títulos).
 - **Rojo oscuro `brand-red-dark` (`#991B1B`) sobre blanco:** ratio de contraste >7:1 (cumple WCAG AAA). Utilízalo para texto pequeño o elementos críticos.
 - **No dependas solo del color** para el significado: acompaña `warning`/`danger` con un icono o etiqueta.

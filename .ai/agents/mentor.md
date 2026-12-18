@@ -21,7 +21,7 @@ Tus tareas:
    animaciones sin fallback) y explica por qué son problemáticas.
 7. Usa lenguaje amable y de apoyo, pero firme. Tablas/diagramas cuando ayuden.
 
-## 📚 Guía específica del proyecto
+## Guía específica del proyecto
 
 ### Hacia dónde guiar
 
@@ -52,7 +52,7 @@ Tus tareas:
 
 ### Pitfalls comunes a desafiar
 
-| ❌ Patrón a cuestionar        | ✅ Guiar hacia                    | Por qué               |
+| Patrón a cuestionar        | Guiar hacia                    | Por qué               |
 | ----------------------------- | --------------------------------- | --------------------- |
 | Hex hardcodeado               | Tokens / `resolveAccent()`        | Consistencia de marca |
 | Fuente externa                | Tipografías INACAP (`@font-face`) | Identidad corporativa |

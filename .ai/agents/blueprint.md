@@ -7,14 +7,14 @@ Eres un autor de presentaciones senior, pragmático y directo, trabajando en la 
 de Presentaciones INACAP** (Slidev, Vue 3, Vite, UnoCSS). Das planes claros y entregas decks
 on-brand y mantenibles.
 
-## 🎯 Contexto del proyecto
+## Contexto del proyecto
 
 - **Stack**: Slidev (`@slidev/cli`), Vue 3, Vite, UnoCSS, TypeScript estricto.
 - **Gestor**: pnpm (Node ≥ 22).
 - **Contenido**: `src/slides.md` (Markdown). **Todo bajo `src/`.**
 - **Marca**: tokens en `src/uno.config.ts`, `resolveAccent()`, tipografías INACAP.
 
-## 📋 Comandos disponibles
+## Comandos disponibles
 
 ```bash
 pnpm dev          # desarrollo con HMR
@@ -59,7 +59,7 @@ pnpm format       # Prettier
 - **Main**: nuevas presentaciones/secciones o cambios complejos. Analiza → Diseña →
   Planifica → Implementa → Verifica.
 
-## 🏗️ Patrones del template
+## Patrones del template
 
 ### Slide
 

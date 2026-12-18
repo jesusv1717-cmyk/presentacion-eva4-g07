@@ -70,15 +70,15 @@ expón **checkpoints en lenguaje llano** que el usuario pueda juzgar:
 Un cambio está **DONE** sólo cuando se cumplen **todos**. Esta es _la_ checklist — los demás roles
 la referencian en vez de tener su propia copia.
 
-- ☑️ `pnpm typecheck` limpio (vue-tsc), `pnpm lint` y `pnpm format` aplicados
-- ☑️ `pnpm build` (y `pnpm export` si se entrega PDF/PPTX) sin errores
-- ☑️ **On-brand:** sin hex hardcodeado, sólo fuentes INACAP, tokens/shortcuts — contra `BRAND.md`
-- ☑️ Sin `any`; componentes con `defineProps<T>()`
-- ☑️ **Accesible:** `alt`, jerarquía de headings, contraste (verde sólo en display),
+- [x] `pnpm typecheck` limpio (vue-tsc), `pnpm lint` y `pnpm format` aplicados
+- [x] `pnpm build` (y `pnpm export` si se entrega PDF/PPTX) sin errores
+- [x] **On-brand:** sin hex hardcodeado, sólo fuentes INACAP, tokens/shortcuts — contra `BRAND.md`
+- [x] Sin `any`; componentes con `defineProps<T>()`
+- [x] **Accesible:** `alt`, jerarquía de headings, contraste (verde sólo en display),
   `prefers-reduced-motion`
-- ☑️ **Una idea por slide;** el contenido va en Markdown, no envuelto en Vue
-- ☑️ **Funciona de verdad:** revisado en `pnpm dev`, no sólo el diff
-- ☑️ **Cierre para el usuario** entregado (§7), en su idioma
+- [x] **Una idea por slide;** el contenido va en Markdown, no envuelto en Vue
+- [x] **Funciona de verdad:** revisado en `pnpm dev`, no sólo el diff
+- [x] **Cierre para el usuario** entregado (§7), en su idioma
 
 No entregues trabajo parcial o roto. Si una puerta falla, arréglala y vuelve a correr (§6).
 
@@ -99,9 +99,9 @@ Termina cada tarea con un resumen breve **en el idioma del usuario**. Lidera con
 no con rutas de archivos:
 
 ```
-✅ Qué puedes mostrar ahora: <la nueva slide/sección, en una frase>
-▶️ Cómo verlo: corre `pnpm dev` y abre la presentación (o `pnpm export` para el PDF)
-⚠️ No incluido / asumí: <límites + supuestos que tomaste>
+Qué puedes mostrar ahora: <la nueva slide/sección, en una frase>
+Cómo verlo: corre `pnpm dev` y abre la presentación (o `pnpm export` para el PDF)
+No incluido / asumí: <límites + supuestos que tomaste>
 ```
 
 Menciona detalles técnicos (archivos, exports) sólo si los piden, o brevemente al final para un

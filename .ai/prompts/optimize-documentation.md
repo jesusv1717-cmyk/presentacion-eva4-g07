@@ -36,7 +36,7 @@ Si no se da target, pídelo y no edites nada.
 ## Salida
 
 Nota de 2 líneas por archivo (qué cambió, por qué) + mensaje de commit sugerido
-(`docs(<área>) 📚: ajusta JSDoc`).
+(`docs(<área>): ajusta JSDoc`).
 
 ## Alcance
 

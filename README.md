@@ -16,7 +16,7 @@
 > **Markdown** para el contenido · **componentes Vue** para lo interactivo ·
 > identidad INACAP (colores, tipografías y logo) centralizada.
 
-## 📢 **Resumen**
+## **Resumen**
 
 - **Proyecto**: Modernización de Sistema RBAC — MSC Chile
 - **Asignatura**: Proyecto Integrador (TIHV43) · Evaluación 1
@@ -27,17 +27,17 @@
 - **Contenido**: `src/slides.md` (Markdown)
 - **Marca**: tokens de color rojo/azul INACAP, tipografías INACAP y logo corporativo
 
-## ✒ **Descripción Técnica**
+## **Descripción Técnica**
 
-- 🎨 **Identidad INACAP lista:** paleta de marca en `src/uno.config.ts`, tipografías
+- **Identidad INACAP lista:** paleta de marca en `src/uno.config.ts`, tipografías
   `INACAP Nueva Sans` / `INACAP Nueva Serif` (`@font-face`) y logo corporativo.
-- 🧩 **Componentes interactivos** auto-importados: `StatCard`, `DailyRoutineSymbols`,
+- **Componentes interactivos** auto-importados: `StatCard`, `DailyRoutineSymbols`,
   `AuroraGlow`, `ThemeSwitcher`, `BrandLogo`.
-- 🖼️ **Layouts custom:** `cover`, `section`, `statement`, `end`.
-- 💫 **Animaciones CSS** fluidas respetando `prefers-reduced-motion`.
-- 📊 **Contenido:** 13 slides ejecutivas con diagramas Mermaid integrados (Arquitectura 3 capas, Secuencia de Fachada de SPs, Flujo de Cotejo Manual).
+- **Layouts custom:** `cover`, `section`, `statement`, `end`.
+- **Animaciones CSS** fluidas respetando `prefers-reduced-motion`.
+- **Contenido:** 13 slides ejecutivas con diagramas Mermaid integrados (Arquitectura 3 capas, Secuencia de Fachada de SPs, Flujo de Cotejo Manual).
 
-## 📥 **Comenzando**
+## **Comenzando**
 
 - Instalar [NodeJS](https://nodejs.org/es/) (`>= 22`).
 - Instalar [PNPM](https://pnpm.io/installation) — `npm i -g pnpm`.
@@ -45,7 +45,7 @@
 - Ejecutar `pnpm dev` (abre `http://localhost:3030` con HMR).
 - Editar [`src/slides.md`](./src/slides.md): los cambios se reflejan en vivo.
 
-## 🧪 **Comandos Disponibles**
+## **Comandos Disponibles**
 
 ```bash
 pnpm dev          # desarrollo interactivo con HMR (http://localhost:3030)
@@ -59,7 +59,7 @@ pnpm lint         # revisión de código con ESLint
 pnpm format       # formateo de código con Prettier
 ```
 
-## 🗂️ **Estructura del Proyecto**
+## **Estructura del Proyecto**
 
 Todo el contenido vive bajo `src/`; el tooling queda en la raíz.
 
