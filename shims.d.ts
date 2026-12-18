@@ -15,6 +15,9 @@ declare module '@slidev/client' {
 		prev: () => Promise<void>;
 	};
 
+	/** Runs the callback every time the slide is shown. */
+	export function onSlideEnter(callback: () => void): void;
+
 	/** True only while this slide is the currently active one. */
 	export function useIsSlideActive(): ComputedRef<boolean>;
 }
